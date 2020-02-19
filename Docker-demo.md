@@ -1,6 +1,6 @@
 # VTT OpenVA Docker demo
 
-VTT OpenVA can be easily tested with example data using [Docker](https://docs.docker.com/). There are two Docker images in Dcoker Hub: 
+VTT OpenVA can be easily tested with example data using [Docker](https://docs.docker.com/). There are two Docker images in Docker Hub: 
 * _pekkasiltanen/openvaplusr_, that contains VTT OpenVA jar-file and R with the libraries used in the visualizations and
 * _pekkasiltanen/postgresopenva_, that contains PostgreSQL database with example data.
 
