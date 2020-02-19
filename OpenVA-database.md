@@ -12,7 +12,7 @@ application-table defines the application. It stores the application identifier,
 |-----|-------------------|-------------------|------------------------|------------------------|
 |  1  | Demo application  | Demo application  | 2017-10-31 09:25:12.1  | 2017-09-29 17:49:14.0  |
 
-## 2.oitype and oitype\_relation
+## 2. oitype and oitype\_relation
 
 oitype - an abbreviation of &quot;object of interest type&quot; - means an entity that is measured and analysed. For example, it can be a device, a building, environment or person.   There can be several different object of interest types in one application.
 
@@ -70,7 +70,7 @@ Example:
 | id  | oitype_id | oitype_title | title             | report_title                     | source_title             | description                                                          | data_source | variabletype | propertytype | datatype | quanttype | numunit | codes_id | codes_title | lowerlimit | upperlimit | alarm_lowerlimit | alarm_upperlimit | outlier_lowerlimit | outlier_upperlimit | alarm_level | goalvalue | referencevalue | measurementtype | time_unit | frequency | referenvalue_type | goalvalue_type | goalvalue_high | referencevalue_high | plottype |
 |-----|-----------|--------------|-------------------|----------------------------------|--------------------------|----------------------------------------------------------------------|-------------|--------------|--------------|----------|-----------|---------|----------|-------------|------------|------------|------------------|------------------|--------------------|--------------------|-------------|-----------|----------------|-----------------|-----------|-----------|-------------------|----------------|----------------|---------------------|----------|
 | 311 | 2         | ship         | ME_FO_consumption | Main Engine Fuel Oil Consumption | CONSUMO PRINCIPAL (KG/H) | Fuel Oil consumption values are used for energy efficiency analysis. | vaf pems    | ts           | m            | quant    | desimal   | KG/H    |          | -           | 0.0        | 1500.0     |                  |                  | -100.0             | 1500.0             |             |           | 739.8          | abs             | sec       | 10        | value             | nogoal         |                |                     | mean     |
-# 4.property\_group and group\_member
+# 4. property\_group and group\_member
 
 Property groups can be used to categorize properties.   group\_member -table links properties to property groups. One property can belong to several property groups.
 
@@ -86,7 +86,7 @@ group\_member
 |----|--------------------|-----------------------|-------------------|----------------------|
 | 20 | 40                 | me_thrust             | 10                | me_measurements      |
 
-## 5.objectofinterest and oi\_relation
+## 5. objectofinterest and oi\_relation
 
 objectofinterest is an instance of oitype. They are the real objects that are monitored. In the example the objects of interest are three ships and the fleet they belong to.
 
@@ -109,7 +109,7 @@ Example.
 | 2  | 4            | ship_fleet   | 2           | ship_2      | hier         | 1                  | fleet_ship            |
 | 3  | 4            | ship_fleet   | 3           | ship_3      | hier         | 1                  | fleet_ship            |
 
-## 6.oi\_measuredproperty
+## 6. oi\_measuredproperty
 
 oi\_measuredproperty -table links objects of interest together with  timeseries properties (=measurements). The data source, lower- and  upperlimits, alarm- and outlier limits, goal- and referencevalue and measurement frequencies can be redefined for each objectofinterest.
 
@@ -117,7 +117,7 @@ oi\_measuredproperty -table links objects of interest together with  timeseries 
 |------|--------------------|-----------------------|------------------------------|-------|----------|-----------------|-------------|------------|------------|------------------|------------------|--------------------|--------------------|-------------|-----------|----------------|-----------|-----------|
 | 1373 | 311                | ME_FO_consumption     | CONSUMO PRINCIPAL (KG/H)     | 3     | ship_3   | ship_3          | vaf pems    | 0.0        | 1500.0     | <null>           | <null>           | -100.0             | 1500.0             | <null>      | <null>    | 700.0          | 10        | sec       |
 
-## 7.oi\_measuredproperty\_value
+## 7. oi\_measuredproperty\_value
 
 oi\_measuredproperty\_value -table contains the real measurements. The measurements are timestamped and linked to the oi\_measuredproperty\_value -table that tells the objectofinterest and the oitype\_property the measurements is related to.
 
@@ -140,7 +140,7 @@ oi\_backgroundproperty\_table contains the static background values of an object
 | 1  | 100                | fish_tank_amout       | 3     | ship_3   | 4                               |
 
 
-## 9.codes and codevalues
+## 9. codes and codevalues
 
 codes-table defines the codesets that are available in the system.
 
@@ -161,7 +161,7 @@ codevalue\_table defines the actual codevalues of each codeset.
 | 5  | 3        | yes_no          | 1          | yes     |
 | 6  | 3        | yes_no          | 0          | no      |
 
-## 10. Visualization
+## 10. visualization
 
 | id | method         | title        | oitypetitle | oitypecount | oismin | oismax | propertymin | propertymax | datatype      | propertytype | engine | application_title | formats | oitype_property | oitype_property_value | quanttype |
 |----|----------------|--------------|-------------|-------------|--------|--------|-------------|-------------|---------------|--------------|--------|-------------------|---------|-----------------|-----------------------|-----------|
@@ -172,7 +172,7 @@ codevalue\_table defines the actual codevalues of each codeset.
 | 8  | MultiOiContour | Contour      |             | ONE         | 1      |        | 1           | 1           | QUANT         | TS           | openva | Demo application  |         |                 |                       |           |
 | 9  | Scatterplot    | Scatter plot |             | ONE         | 2      |        | 2           | 2           | QUANT         | NOTS         | openva | Demo application  |         |                 |                       |           |
 
-## 11. Account
+## 11. account
 
 | id | username   | password                                                     | enabled |
 |----|------------|--------------------------------------------------------------|---------|
