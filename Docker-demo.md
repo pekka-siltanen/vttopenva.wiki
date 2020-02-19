@@ -10,3 +10,5 @@ You will see the main OpenVA user interface:
 <img src="https://user-images.githubusercontent.com/8733408/74811858-0c02cb00-52fb-11ea-808c-61e58f7151b4.png" width="480">
 
 On the top-left there are three ships whose measurements are stored in the demo database. Select one or more of the ships and one or more measurement. Selections are shown on the right and and the visualizations that are available for the selected parameters are shown in the right-bottom. Select a visualization and it wil be opened in the middle. 
+
+Note that this demo assumes that you are running Docker on localhost. If you want to run it on external server, you have to make few changes in [application.properties](https://github.com/pekka-siltanen/vttopenva/blob/master/application.properties) used by OpenVA.
