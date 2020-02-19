@@ -6,3 +6,5 @@ VTT OpenVA can be easily tested with example data using [Docker](https://docs.do
 
 The easiest way to start the Docker images is to use [Docker compose](https://docs.docker.com/compose/). Just download [docker-compose.yml](https://github.com/pekka-siltanen/vttopenva/blob/master/docker-compose.yml) to your computer, run _docker-compose up -d_  in the same directory and open _http://localhost:8080_ in your browser. Demo user is _openvademo_ and password _a_.
 
+![OpenVA UI](https://user-images.githubusercontent.com/8733408/74811858-0c02cb00-52fb-11ea-808c-61e58f7151b4.png)
+<img src="https://user-images.githubusercontent.com/8733408/74811858-0c02cb00-52fb-11ea-808c-61e58f7151b4.png" width="48">
