@@ -4,4 +4,5 @@ VTT OpenVA can be easily tested with example data using [Docker](https://docs.do
 * _pekkasiltanen/openvaplusr_, that contains VTT OpenVA jar-file and R with the libraries used in the visualizations and
 * _pekkasiltanen/postgresopenva_, that contains PostgreSQL database with example data.
 
-The easiest way to start the Docker images is to use [Docker compose](https://docs.docker.com/compose/). Just download [docker-compose.yml](https://github.com/pekka-siltanen/vttopenva/blob/master/docker-compose.yml) to your computer, run _docker-compose up -d_  in the same directory and open _http://localhost:8080_ in your browser.
+The easiest way to start the Docker images is to use [Docker compose](https://docs.docker.com/compose/). Just download [docker-compose.yml](https://github.com/pekka-siltanen/vttopenva/blob/master/docker-compose.yml) to your computer, run _docker-compose up -d_  in the same directory and open _http://localhost:8080_ in your browser. Demo user is _openvademo_ and password _a_.
+
