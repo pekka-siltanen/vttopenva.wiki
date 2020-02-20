@@ -36,7 +36,7 @@ This API offers methods for getting varaiables related information from the data
 
 This API offers methods for getting variables related information from the database.
 
-`Java class: fi.vtt.openva.controller.VariableRESTController` 
+`Java class: fi.vtt.openva.controller.VisualizationRESTController` 
 
 | Request |  Description |
 |---------|--------------|
