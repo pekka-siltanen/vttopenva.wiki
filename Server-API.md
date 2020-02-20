@@ -12,9 +12,9 @@ This API offers methods for getting object of interest related information from 
 |-----------------------------------|-----------------------------------------------|
 | [GET getObjectList/{oiTypeTitle}](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/#user-content-get-getobjectlistoitypetitle)   | provides all the objects of given object type |
 | [GET getFirstLevelObjects](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/#user-content-get-getfirstlevelobjects)        | provides all object that do not have parents  |
-| GET getChildrenByObjectId/{oiId}  | provides all children of a given object       |
-| GET getObjectHierarchy            | provides object hierarchy                     |
-| GET getObjectTypes                | provides object types                         |
+| [GET getChildrenByObjectId/{oiId}}](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/#user-content-get-getchildrenbyobjectidoiid)  | provides all children of a given object       |
+| [GET getObjectHierarchy](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/document.querySelector("#user-content-get-getobjecthierarchy"))            | provides object hierarchy                     |
+| [GET getObjectTypes](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/#user-content-get-getobjecttypes)                | provides object types                         |
        
 ## Variables API
 
