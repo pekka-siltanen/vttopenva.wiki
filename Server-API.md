@@ -1,1 +1,52 @@
 # Server API
+
+The Server API offers a set of API calls that allow you to get data from OpenVA database. Currently API does not support updating the database. In practice datyabase is populated using SQL commands from Python or R scripts. These scripts are not part of this Open Source release. There are plans to implement update API in the future.
+
+## Object of interest API
+
+This API offers methods for getting object of interest related information from the database.
+
+`Java class: fi.vtt.openva.controller.OiRESTController`  
+
+| Request                           |  Description                                  |
+|-----------------------------------|-----------------------------------------------|
+| GET getObjectList/{oiTypeTitle}   | provides all the objects of given object type |
+| GET getFirstLevelObjects          | provides all object that do not have parents  |
+| GET getChildrenByObjectId/{oiId}  | provides all children of a given object       |
+| GET getObjectHierarchy            | provides object hierarchy                     |
+| GET getObjectTypes                | provides object types                         |
+       
+## Variables API
+
+This API offers methods for getting varaiables related information from the database.
+
+`Java class: fi.vtt.openva.controller.VariableRESTController` 
+
+| Request |  Description |
+|---------|--------------|
+| GET getVariablesByOiTypeTitle/{oiTypeTitle}/{propertyType}  | provides all the objects of given object type and property type |
+| GET getVariableGroups         | provides all variable groups |
+| GET getVariables/{oisId}/{propertyType}  | provides variables of given object and propertytype |
+| GET getCodeValues/{codeTitle}           | provides code values of given code |
+| GET getBackgroundValues/{typePropIds}               | provides background variables values of given properties|
+| GET getUniqueBackgroundValues/{typeTitle}/{codesTitle} | not used|
+
+## Visualizations API
+
+This API offers methods for getting variables related information from the database.
+
+`Java class: fi.vtt.openva.controller.VariableRESTController` 
+
+| Request |  Description |
+|---------|--------------|
+| GET {analysisName}/params?param1=value1&param2=value2... |  runs given analysis with parameters in params-list |
+| GET getVisualisationCandidates/{ois}/{vars}/{applicationTitle} |  provides visualization candidates for given objects, variables and application |
+
+## Access API
+
+This API offers methods for getting access information from database.
+
+`Java class: fi.vtt.openva.controller.AccessRESTController` 
+| Request |  Description |
+|---------|--------------|
+| GET user |  provides information of current user |
