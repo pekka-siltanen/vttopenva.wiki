@@ -40,8 +40,8 @@ This API offers methods for getting variables related information from the datab
 
 | Request |  Description |
 |---------|--------------|
-| GET {analysisName}/params?param1=value1&param2=value2... |  runs given analysis with parameters in params-list |
-| GET getVisualisationCandidates/{ois}/{vars}/{applicationTitle} |  provides visualization candidates for given objects, variables and application |
+| [GET {analysisName}/params?param1=value1&param2=value2...](https://github.com/pekka-siltanen/vttopenva/wiki/Visualizations-API/#user-content-get-analysisnameparams) |  runs given analysis with parameters in params-list |
+| [GET getVisualisationCandidates/{ois}/{vars}/{applicationTitle}](https://github.com/pekka-siltanen/vttopenva/wiki/Visualizations-API/#user-content-get-getvisualisationcandidates) |  provides visualization candidates for given objects, variables and application |
 
 ## Access API
 
