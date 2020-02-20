@@ -12,8 +12,6 @@ Details on how to change and extend client can be found [here](https://github.co
 ## Server
 Main functionality on the server is implemented in Java, using SpringBoot framework. Server REST API is decscribed [here](https://github.com/pekka-siltanen/vttopenva/wiki/Server-API).
 
-Analysis algorithms are implemented in R or Python. There are Java interface for starting R and Python scripts, sending parameters to them, and getting results from the scripts. Analysis interfaces are described [here](https://github.com/pekka-siltanen/vttopenva/wiki/Analysis-interfaces).
-
 R and Python analysis scripts are stored in the OpenVA package. Details on how to write analysis scripts and how to get them available in the user interface is described [here](https://github.com/pekka-siltanen/vttopenva/wiki/Analysis-scripts).
 
 Data to be analysed (normally measurements) is stored in OpenVA database. Database structure is described [here](https://github.com/pekka-siltanen/vttopenva/wiki/OpenVA-database).
