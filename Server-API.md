@@ -50,4 +50,4 @@ This API offers methods for getting access information from database.
 `Java class: fi.vtt.openva.controller.AccessRESTController` 
 | Request |  Description |
 |---------|--------------|
-| GET user |  provides information of current user |
+| [GET user](https://github.com/pekka-siltanen/vttopenva/wiki/Access-API/#user-content-get-user) |  provides information of current user |
