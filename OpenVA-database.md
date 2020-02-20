@@ -163,6 +163,27 @@ codevalue\_table defines the actual codevalues of each codeset.
 
 ## 10. visualization
 
+visualization -table contains information needed to select visualization methods that are available for the parameters taht thh user selected. The parameters that affect the selection are e.g. number of objects, number of variables and properties of the variables.
+
+The table columns are the following
+* id
+* method: name of the analysis method to run. Equals name of the R or Python-script,
+* title: name of the analysis methods that is shown to the user,
+* oitypetitle: type of selected object(s),
+* oitypecount: number of selected objects. Possible values are `ONE, ONE_PLUS, TWO, ONE_PLUS_RELATION`,
+* oismin: minimum number of selected objects,	
+* oismax: maximum number of selected objects,
+* propertymin: minimum number of selected variables,	
+* propertymax: maximum number of selected variables,
+* datatype: type of the selected variables (nominal vs. quantitative). Possible values are: `QUANT, NOM, QUANT\_INTEGER, ORD`,
+* propertytype: type of selected variables (time-series of not). Possible values are: `TS, NOTS`,	
+* engine: visalizatioengine used to run analysis. Should be `openva`, until new engines are implemented.	
+* application_title, title of application in application -table. Several applications may use same db and have different visualizations,	
+* formats: available output formats for analysis result. Possible values are: `rawdata, pdf, interactive, raster, vector`. 	
+* oitype_property: not used	
+* oitype_property_value: not used	
+* quanttype: not used
+
 | id | method         | title        | oitypetitle | oitypecount | oismin | oismax | propertymin | propertymax | datatype      | propertytype | engine | application_title | formats | oitype_property | oitype_property_value | quanttype |
 |----|----------------|--------------|-------------|-------------|--------|--------|-------------|-------------|---------------|--------------|--------|-------------------|---------|-----------------|-----------------------|-----------|
 | 1  | Barchart       | Bar chart    |             | ONE         | 1      |        | 1           | 1           | NOM           |              | openva | Demo application  |         |                 |                       |           |
@@ -173,6 +194,11 @@ codevalue\_table defines the actual codevalues of each codeset.
 | 9  | Scatterplot    | Scatter plot |             | ONE         | 2      |        | 2           | 2           | QUANT         | NOTS         | openva | Demo application  |         |                 |                       |           |
 
 ## 11. account
+
+User accounts
+
+* username: name of the user,
+* password: password strored using BCrypt strong hashing function,
 
 | id | username   | password                                                     | enabled |
 |----|------------|--------------------------------------------------------------|---------|
