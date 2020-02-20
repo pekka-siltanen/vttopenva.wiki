@@ -24,9 +24,6 @@ http://localhost:8080/query/getVariables/2/b
 |  title | title of the variable  | 
 
 
-|  reportTitle| report titleof the object  | 
-
-
 ## GET getVariablesByOiTypeTitle
 ### How to call it
 http://localhost:8080/query/getVariablesByOiTypeTitle/ship/m
