@@ -24,12 +24,13 @@ This API offers methods for getting varaiables related information from the data
 
 | Request |  Description |
 |---------|--------------|
-| GET getVariablesByOiTypeTitle/{oiTypeTitle}/{propertyType}  | provides all the objects of given object type and property type |
-| GET getVariableGroups         | provides all variable groups |
-| GET getVariables/{oisId}/{propertyType}  | provides variables of given object and propertytype |
-| GET getCodeValues/{codeTitle}           | provides code values of given code |
-| GET getBackgroundValues/{typePropIds}               | provides background variables values of given properties|
-| GET getUniqueBackgroundValues/{typeTitle}/{codesTitle} | not used|
+| [GET getVariables/{oisId}/{propertyType}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getvariables)  | provides variables of given object and propertytype |
+| [GET getVariablesByOiTypeTitle/{oiTypeTitle}/{propertyType}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getvariablesbyoitypetitle)  | provides all the objects of given object type and property type |
+| [GET getVariableGroups](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getvariablegroups)         | provides all variable groups |
+| [GET getVariablesByGroup/{oiTypeId}/{groupId}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getvariablesbygroup)  | provides variables of given oitype and group|
+| [GET getCodeValues/{codeTitle}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getcodevalues)           | provides code values of given code |
+| [GET getBackgroundValues/{typePropIds}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getbackgroundvalues)               | provides background variables values of given properties|
+| [GET getUniqueBackgroundValues/{typeTitle}/{codesTitle}](https://github.com/pekka-siltanen/vttopenva/wiki/Variables-API/#user-content-get-getuniquebackgroundvalues) | not used|
 
 ## Visualizations API
 
