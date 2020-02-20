@@ -10,7 +10,7 @@ This API offers methods for getting object of interest related information from 
 
 | Request                           |  Description                                  |
 |-----------------------------------|-----------------------------------------------|
-| GET getObjectList/{oiTypeTitle}   | provides all the objects of given object type |
+| [GET getObjectList/{oiTypeTitle}](https://github.com/pekka-siltanen/vttopenva/wiki/Object-of-interest-REST-API/_edit#user-content-get-getobjectlistoitypetitle)   | provides all the objects of given object type |
 | GET getFirstLevelObjects          | provides all object that do not have parents  |
 | GET getChildrenByObjectId/{oiId}  | provides all children of a given object       |
 | GET getObjectHierarchy            | provides object hierarchy                     |
