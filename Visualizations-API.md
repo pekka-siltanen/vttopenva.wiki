@@ -12,7 +12,7 @@ http://localhost:8080/query/Histogram/params?oiids=2&varids=194&starttime=2017-0
 | field | description            |
 |-----|-------------------|
 |  image  | url of the image created | 
-|  imagetype | type of the image requested | 
+|  imagetype | type of the image requested. Possible types are: raster, vector, data, pdf and interactive | 
 |  title| title of the visualization | 
 |  width| width of the image  | 
 |  height| heightof the image  | 
