@@ -6,16 +6,20 @@ The AngularJS HTML templates and corresponding controllers can be found in the f
 
 `navigation` view is defined in the file `templates/ui/navigation/navigation.html`. It contains application logos, texts, and `datetimehorizontal` view for selecting start and end time for the analysis. 
 
-`visualizationArea`  is defined in the file `templates/ui/visualizationarea/visualizationArea.html`. It uses several views:
-* `selectedObjects`: templates/ui/visualizationselection/selectedObjects.html
-* `selectedVariables`: templates\ui\visualizationselection\selectedVariables.html
-* `visualizations`: `templates\ui\visualizationselection\visualizations.html`
-* `specialVisualizations`:`templates\ui\visualizationselection\specialVisualizations.html`
-* `imagetypeselection`:`templates\ui\imagetypeselection\imagetypeselection.html`
+`visualizationArea`  is defined in the file `templates/ui/visualizationarea/visualizationArea.html`. It is composed of two views:
+* `objectvariableaggregator`: `templates\ui\parameterselection\objectVariableAggregator.html` aggregates two views:
+    * `objectselection`: `templates/ui/parameterselection/objectselection.html`
+    * `variableselection`: `templates/ui/parameterselection/variableselection.html`
+* `objectvariableselection`: `templates/ui/visualizationselection/visualizationSelectionAggregator.html` aggregates five views:
+    * `selectedObjects`: `templates/ui/visualizationselection/selectedObjects.html`
+    * `selectedVariables`: `templates\ui\visualizationselection\selectedVariables.html`
+    * `visualizations`: `templates\ui\visualizationselection\visualizations.html`
+    * `specialVisualizations`:`templates\ui\visualizationselection\specialVisualizations.html`
+    * `imagetypeselection`:`templates\ui\imagetypeselection\imagetypeselection.html`
 
 Position of the views in `visualizationArea` is shown in the image below:
 
-![image](https://user-images.githubusercontent.com/8733408/75152201-2da3ee00-5711-11ea-9185-d9eb859b2407.png)
+![image](https://user-images.githubusercontent.com/8733408/75218454-04cc3900-57a3-11ea-83dc-2aed0462fc52.png)
 
 # How to add new view
 1. Create a new HTML template and corrsponding JavaScript controller in `/src/main/resources/static/templates` folder.
