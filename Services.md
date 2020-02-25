@@ -65,6 +65,16 @@ configurationService implements the following functions:
 * `getSpecialVisualizations`: get list of special visualization candidates
 
 ## metadataService
+* `getVisualizationCandidates`: provides visualization candidates for selected parameters
+* `getVariables`: provides variables of selected object
+* `getVariablesByOiTypeTitle`: provides all the objects of selected object type 
+* `getVariableGroups`: provides all variable groups
+* `getVariablesByGroup`: provides variables of selected oitype and group
+* `getObjectList`: provides all the objects of selected object type 
+* `getObjectHierarchy`: provides object hierarchy
+* `getCodeValues`: provides code values of given code
+* `getUniqueBackgroundValues`: provides background variable values of given properties
+* `getMaxMinDateTime`: get minimum and maximum time stamps for measurements
 
 ## analysisService
 
