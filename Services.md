@@ -17,6 +17,53 @@ configurationService implements the following functions:
 
 ## parameterservice
 
+`parameterservice`stores parameters that the user selects from UI and that are needed when running analysis.
+
+* `addSelectedVar`: add the the selected variable to list of selected variables. This will be removed in future. `removeSelectedVar`: remove selected variable from list of selected variables. This will be removed in future.
+* `getVariables`: get list of selected variables. This will be removed in future.
+* `clearVariables`: delete all from list of selected variables
+<br/>  
+ 
+* `addSelectedOi`:  add the the selected object to list of selected objects. This will be removed in future.
+* `removeSelectedOi`: remove selected object from list of selected objects. This will be removed in future.
+* `getObjects`: get list of selected objects. This will be removed in future.
+* `clearObjects`:  delete all from list of selected variables. This will be removed in future.       
+<br/> 
+
+* `addSelectedParameter`: add selected parameter (object or variable) to list of selected parameters (this is preffered in the future over separate lists for varaiables and objects)
+* `removeSelectedParameter`: remove selected parameter  object or variable) from list of selected parameters.  
+* `getParameters`: get list of selected parameters
+* `getParametersByType`: get list of selected parameters by type: type one of "b" (background), "m" (measurement), "i" (indicator), "oi": object of interest      
+* `clearParameters`: delete from list of selected parameters by type:  type "all" or one of above
+<br/>	
+	      
+* `setStartDateTime`: set start time for analysis
+* `setEndDateTime`: set end time for analysis 
+<br/>
+
+* `getStartDateTime`: set end time for analysis
+* `getEndDateTime`: get end time for analysis
+<br/>
+
+* `getTimeUnit`: set time unit for analysis
+* `setTimeUnit`: get time unit for analysis
+<br/> 
+
+* `getImageType`: get image type for analysis.
+* `setImageType`: set image type for analysis. Possible values are: rawdata, pdf, interactive, raster, vector 
+<br/>   
+
+* `getVisualizationMethod`: get visualization method.
+* `setVisualizationMethod`: set visualization method for analysis. Must be one of the mathod -field values in visualization table
+<br/> 
+     
+* `getVisualizationTitle`: set visualization title 
+* `setVisualizationTitle`: set visualization title for analysis.
+<br/>  
+    
+* `setSpecialVisualizations`: set list of special visualization candidates
+* `getSpecialVisualizations`: get list of special visualization candidates
+
 ## metadataService
 
 ## analysisService
