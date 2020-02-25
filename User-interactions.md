@@ -19,7 +19,7 @@ The AngularJS HTML templates and corresponding controllers can be found in the f
 
 Position of the views in `visualizationArea` is shown in the image below:
 
-![image](https://user-images.githubusercontent.com/8733408/75218454-04cc3900-57a3-11ea-83dc-2aed0462fc52.png)
+![image](https://user-images.githubusercontent.com/8733408/75218535-2f1df680-57a3-11ea-9e2b-12c3a3f3f3e1.png)
 
 # How to add new view
 1. Create a new HTML template and corrsponding JavaScript controller in `/src/main/resources/static/templates` folder.
