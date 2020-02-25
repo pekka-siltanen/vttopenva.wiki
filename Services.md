@@ -2,7 +2,7 @@
 Services that the user interface views use are located in the folder `src/main/resources/static/services`.
 
 ## configurationService
-`services/configurationservice.js`
+`services/configurationservice.js`<br/>
 configurationService implements the following functions:
 * getConfigurationInfo: get configuration information for the user interface: edit this funciton to set glbal parameters used in the UI. The parameters are:
     * `oiSelectionUi`: object selection ui type, either `list` or `hierarchy`
@@ -17,7 +17,7 @@ configurationService implements the following functions:
 * updateStartEndTime: update the configuration information with current minimum and maximum timestamps from database
 
 ## parameterservice
-`services/parameterservice.js`
+`services/parameterservice.js`<br/>
 `parameterservice`stores parameters that the user selects from UI and that are needed when running analysis.
 
 * `addSelectedVar`: add the the selected variable to list of selected variables. This will be removed in future. `removeSelectedVar`: remove selected variable from list of selected variables. This will be removed in future.
@@ -85,7 +85,6 @@ configurationService implements the following functions:
 
 ## visualizationService
 `services/visualizationservice.js`
-
 * `add`: add new visualization to `visualizationView`
 * `get`: get list of visualizations in `visualizationView`
 * `run`: run new visualization task
