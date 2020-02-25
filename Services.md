@@ -2,6 +2,7 @@
 Services that the user interface views use are located in the folder `src/main/resources/static/services`.
 
 ## configurationService
+`services/configurationservice.js`
 configurationService implements the following functions:
 * getConfigurationInfo: get configuration information for the user interface: edit this funciton to set glbal parameters used in the UI. The parameters are:
     * `oiSelectionUi`: object selection ui type, either `list` or `hierarchy`
@@ -16,7 +17,7 @@ configurationService implements the following functions:
 * updateStartEndTime: update the configuration information with current minimum and maximum timestamps from database
 
 ## parameterservice
-
+`services/parameterservice.js`
 `parameterservice`stores parameters that the user selects from UI and that are needed when running analysis.
 
 * `addSelectedVar`: add the the selected variable to list of selected variables. This will be removed in future. `removeSelectedVar`: remove selected variable from list of selected variables. This will be removed in future.
@@ -65,6 +66,7 @@ configurationService implements the following functions:
 * `getSpecialVisualizations`: get list of special visualization candidates
 
 ## metadataService
+`services/metadataservice.js`
 * `getVisualizationCandidates`: provides visualization candidates for selected parameters
 * `getVariables`: provides variables of selected object
 * `getVariablesByOiTypeTitle`: provides all the objects of selected object type 
@@ -77,5 +79,16 @@ configurationService implements the following functions:
 * `getMaxMinDateTime`: get minimum and maximum time stamps for measurements
 
 ## analysisService
+`services/analyticsservice.js`
+* `run`: run analysis of selected method and parameters
+* `cancel`: cancel latest analysis
 
 ## visualizationService
+`services/visualizationservice.js`
+
+* `add`: add new visualization to `visualizationView`
+* `get`: get list of visualizations in `visualizationView`
+* `run`: run new visualization task
+* `addOpeningVisualizations`: add opening visualizations that are shown when UI is opened
+* `startSpinner`: Start spinner in the middle of UI
+* `endSpinner`: End spinner
