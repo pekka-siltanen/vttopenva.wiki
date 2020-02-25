@@ -1,1 +1,3 @@
 # Analysis scripts
+
+In order to add a new visualization, one must first create an R script in `resources/static/R` folder to make a raster image. Parameters are delivered to the R scripts by simply replacing parameters names in the R files by actual parameters: e.g. oiids = "<oiids>" will be oiids = "1,2" when two objects are selected. Then one must add new row to `visualization` database table, where method field equals to the name of the R file without prefix ".R". 
