@@ -18,4 +18,4 @@ Note that this demo assumes that you are running Docker on localhost. If you wan
 In order to run VTT OpenVA on server you will have to replace line `server.url=http://localhost` with `server.url=http://<your ip or domain name>`. If you want to run OpenVA over secure https connection, you will need to generate certificate in p12-format and copy it to openvaplusr-container (`docker cp keystore.p12 openvaplusr:/keystore.p12`) and remove comments and edit lines `#server.ssl.key-store-password: <password>`
 `#server.ssl.keyStoreType: PKCS12`
 `#server.ssl.keyAlias: tomcat`
-`#server.ssl.key-store: file:keystore.p12` in application.properties.
+`#server.ssl.key-store: file:keystore.p12` in `application.properties`.
